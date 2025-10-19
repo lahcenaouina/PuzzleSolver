@@ -1,0 +1,14 @@
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\bin\Release\net8.0\FINDSOL.exe
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\bin\Release\net8.0\FINDSOL.deps.json
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\bin\Release\net8.0\FINDSOL.runtimeconfig.json
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\bin\Release\net8.0\FINDSOL.dll
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\bin\Release\net8.0\FINDSOL.pdb
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\obj\Release\net8.0\FINDSOL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\obj\Release\net8.0\FINDSOL.AssemblyInfoInputs.cache
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\obj\Release\net8.0\FINDSOL.AssemblyInfo.cs
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\obj\Release\net8.0\FINDSOL.csproj.CoreCompileInputs.cache
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\obj\Release\net8.0\FINDSOL.dll
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\obj\Release\net8.0\refint\FINDSOL.dll
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\obj\Release\net8.0\FINDSOL.pdb
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\obj\Release\net8.0\FINDSOL.genruntimeconfig.cache
+C:\Users\lahce\source\repos\FINDSOL\FINDSOL\obj\Release\net8.0\ref\FINDSOL.dll
